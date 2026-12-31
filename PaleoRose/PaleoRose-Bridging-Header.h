@@ -16,3 +16,16 @@
 #import "XRTableImporterDelimiterController.h"
 #import "XRTableImporterXRose.h"
 #import "XRoseWindowController.h"
+
+// Headers needed by the Swift preview code in `Previews/`
+#import "XRoseView.h"
+#import "XRAppendDialogController.h"
+#import "FStatisticController.h"
+#import "XRExportGraphicAccessory.h"
+#import "XREncodingAccessoryView.h"
+#import "XRCoreInspector.h"
+#import "XREmptyInspectorController.h"
+#import "XRGeometryInspector.h"
+#import "XRGridInspector.h"
+#import "XRVectorInspector.h"
+#import "XRDataInspector.h"
